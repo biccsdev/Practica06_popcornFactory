@@ -2,4 +2,7 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="fondo">#1d1d1d</color>
+    <color name="fondo_boton">#ffd501</color>
+    <color name="letra">#c5c5c5</color>
 </resources>
