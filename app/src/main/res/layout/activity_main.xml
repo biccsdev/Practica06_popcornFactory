@@ -3,48 +3,48 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
-    android:layout_width="match_parent"
     android:orientation="vertical"
+    android:background="@color/almostblack"
+    android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/fondo"
     tools:context=".MainActivity">
 
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:textSize="24sp"
-        android:layout_marginTop="45dp"
-        android:textColor="@color/fondo_boton"
-        android:fontFamily="sans-serif-light"
-        android:text="@string/peliculas"
-        android:textAlignment="textStart"
-        android:layout_marginLeft="15dp"/>
 
-    <GridView
-        android:id="@+id/gridview"
+    <ImageView
         android:layout_width="match_parent"
-        android:layout_height="313dp"
-        android:numColumns="3"
-        android:padding="15dp"></GridView>
+        android:layout_height="461dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/popcorn"
+        />
 
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:textSize="24sp"
-        android:layout_marginTop="45dp"
-        android:textColor="@color/fondo_boton"
-        android:fontFamily="sans-serif-light"
-        android:text="@string/series"
-        android:textAlignment="textEnd"
-        android:layout_marginRight="15dp"/>
-    <GridView
-        android:id="@+id/gridviewseries"
-        android:numColumns="3"
-        android:padding="15dp"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent">
+        android:layout_marginTop="15dp"
+        android:paddingHorizontal="25dp"
+        android:text="@string/welcome_text"
+        android:fontFamily="sans-serif-condensed"
+        android:textColor="@color/babygray"
+        android:textSize="20sp"
+        android:textAlignment="center"
+        />
 
-    </GridView>
+    <Button
+        android:id="@+id/buttonInit"
+        android:layout_width="237dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/round_button"
+        android:text="@string/start_button"
+        android:backgroundTint="@color/musatrd"
+        android:textColor="@color/almostblack"
+        android:layout_gravity="center"
+        />
+
+
+
+
+
 
 
 </LinearLayout>
