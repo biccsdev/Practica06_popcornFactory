@@ -20,12 +20,13 @@
         android:textAlignment="textStart"
         android:layout_marginLeft="15dp"/>
 
-    <GridView
-        android:id="@+id/gridview"
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerPeliculas"
         android:layout_width="match_parent"
-        android:layout_height="313dp"
-        android:numColumns="3"
-        android:padding="15dp"></GridView>
+        android:layout_height="268dp"
+        android:clipToPadding="false"
+        android:padding="15dp"
+        tools:listitem="@layout/pelicula" />
 
     <TextView
         android:layout_width="match_parent"
@@ -37,14 +38,13 @@
         android:text="@string/series"
         android:textAlignment="textEnd"
         android:layout_marginRight="15dp"/>
-    <GridView
-        android:id="@+id/gridviewseries"
-        android:numColumns="3"
-        android:padding="15dp"
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerSeries"
         android:layout_width="match_parent"
-        android:layout_height="match_parent">
-
-    </GridView>
+        android:layout_height="wrap_content"
+        android:padding="15dp"
+        android:clipToPadding="false"
+        tools:listitem="@layout/pelicula"/>
 
 
 </LinearLayout>
